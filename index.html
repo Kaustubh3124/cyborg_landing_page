@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>AEON // Next-Gen Cybernetic & Neural Interfaces</title>
+  <meta name="description" content="Synthesize biological precision with cybernetic optimization. Explore AEON Neural Uplinks, Ocular Matrices, and Spinal Core Augmentations. Upgrade your vessel.">
+  <meta name="keywords" content="cyborg, neural link, cybernetics, cyberware, biohacking, futuristic UI, landing page">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="laser-scanner"></div>
+  <div class="grid-noise-overlay"></div>
+
+  <header class="system-header">
+    <div class="logo-group">
+      <span class="system-status-indicator blink"></span>
+      <span class="logo-text">AEON // NEURAL_LINK</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#blueprint" class="nav-item">01. Blueprints</a>
+      <a href="#compiler" class="nav-item">02. compiler</a>
+      <a href="#modules" class="nav-item">03. modules</a>
+      <a href="#terminal" class="nav-item">04. terminal</a>
+    </nav>
+
+    <div class="system-diagnostics">
+      <div class="diagnostic-stat">
+        <span class="stat-label">LATENCY:</span>
+        <span class="stat-value text-accent" id="system-latency">12.04 ms</span>
+      </div>
+      <div class="diagnostic-stat clock-stat">
+        <span class="stat-label">SYS_TIME:</span>
+        <span class="stat-value" id="system-clock">00:00:00</span>
+      </div>
+      <button class="audio-control-btn" id="audio-toggle" title="Toggle audio synthesis feed">
+        <span class="audio-wave">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span class="audio-label">AUDIO: OFF</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="section-hero" id="blueprint">
+    <div class="hero-layout">
+      <div class="hero-content">
+        <div class="classification-tag">// SUBJECT SPECIFICATIONS: PROJECT_AEON</div>
+        <h1 class="hero-title">
+          Upgrade the Vessel.<br>
+          <span class="gradient-text">Transcend the biological.</span>
+        </h1>
+        <p class="hero-description">
+          We manufacture high-precision cybernetic interfaces and biomechanical sensory augmentations. Engineer high-speed neural pipelines, bypass organic thresholds, and claim computational autonomy.
+        </p>
+
+        <div class="technical-stats-row">
+          <div class="tech-indicator">
+            <span class="ind-number">1.2 TB/s</span>
+            <span class="ind-label">Neural Bandwidth</span>
+          </div>
+          <div class="tech-indicator">
+            <span class="ind-number">0.02 ms</span>
+            <span class="ind-label">Reflex Latency</span>
+          </div>
+          <div class="tech-indicator">
+            <span class="ind-number">400%</span>
+            <span class="ind-label">Cognitive Sync</span>
+          </div>
+        </div>
+
+        <div class="cta-group">
+          <a href="#compiler" class="btn btn-primary" id="btn-boot-compiler">
+            <span class="btn-hover-border"></span>
+            <span class="btn-text">BOOT CONFIGURATOR</span>
+            <span class="btn-icon">→</span>
+          </a>
+          <a href="#terminal" class="btn btn-secondary" id="btn-access-term">
+            <span class="btn-text">INITIALIZE TERMINAL</span>
+            <span class="btn-icon">&gt;_</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visualizer-container">
+        <div class="visualizer-card">
+          <div class="visualizer-header">
+            <span class="panel-name">INTEGRATED WIREFRAME SCHEMA</span>
+            <span class="panel-coord">LOC_45 // SUB_SEC_A</span>
+          </div>
+
+          <div class="visualizer-viewport">
+            <svg class="cyborg-blueprint" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="glow-grad" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="var(--color-accent-raw)" stop-opacity="0.3"/>
+                  <stop offset="100%" stop-color="var(--color-accent-raw)" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+
+              <g stroke="rgba(255, 62, 24, 0.08)" stroke-width="0.5">
+                <line x1="50" y1="0" x2="50" y2="600" />
+                <line x1="100" y1="0" x2="100" y2="600" />
+                <line x1="150" y1="0" x2="150" y2="600" />
+                <line x1="200" y1="0" x2="200" y2="600" />
+                <line x1="250" y1="0" x2="250" y2="600" />
+                <line x1="300" y1="0" x2="300" y2="600" />
+                <line x1="350" y1="0" x2="350" y2="600" />
+                <line x1="400" y1="0" x2="400" y2="600" />
+                <line x1="450" y1="0" x2="450" y2="600" />
+                <line x1="500" y1="0" x2="500" y2="600" />
+                <line x1="550" y1="0" x2="550" y2="600" />
+
+                <line x1="0" y1="50" x2="600" y2="50" />
+                <line x1="0" y1="100" x2="600" y2="100" />
+                <line x1="0" y1="150" x2="600" y2="150" />
+                <line x1="0" y1="200" x2="600" y2="200" />
+                <line x1="0" y1="250" x2="600" y2="250" />
+                <line x1="0" y1="300" x2="600" y2="300" />
+                <line x1="0" y1="350" x2="600" y2="350" />
+                <line x1="0" y1="400" x2="600" y2="400" />
+                <line x1="0" y1="450" x2="600" y2="450" />
+                <line x1="0" y1="50" x2="600" y2="50" />
+                <line x1="0" y1="500" x2="600" y2="500" />
+                <line x1="0" y1="550" x2="600" y2="550" />
+              </g>
+
+              <circle cx="300" cy="280" r="190" fill="none" stroke="rgba(255, 62, 24, 0.15)" stroke-width="1" stroke-dasharray="10 6" />
+              <circle cx="300" cy="280" r="120" fill="none" stroke="rgba(255, 62, 24, 0.1)" stroke-width="0.5" />
+
+              <g class="blueprint-skeleton" stroke="var(--color-border-light)" stroke-width="1.2" fill="none">
+                <path d="M 180,240 C 180,120 420,120 420,240 C 420,330 380,390 350,430 L 330,480 L 270,480 L 250,430 C 220,390 180,330 180,240 Z" />
+
+                <rect x="235" y="210" width="40" height="30" rx="3" stroke-opacity="0.6"/>
+                <circle cx="255" cy="225" r="8" stroke="rgba(255, 62, 24, 0.5)"/>
+
+                <rect x="325" y="210" width="40" height="30" rx="3" stroke="var(--color-accent)" stroke-width="1.5" />
+                <line x1="315" y1="225" x2="375" y2="225" stroke="var(--color-accent)" stroke-width="0.5" />
+                <line x1="345" y1="200" x2="345" y2="250" stroke="var(--color-accent)" stroke-width="0.5" />
+                <circle cx="345" cy="225" r="10" stroke="var(--color-accent)" stroke-dasharray="2 2" />
+                <circle cx="345" cy="225" r="4" fill="var(--color-accent)" />
+
+                <path d="M 292,250 L 300,230 L 308,250 L 300,270 Z" stroke-opacity="0.4"/>
+
+                <path d="M 210,320 L 240,410 L 270,440 L 330,440 L 360,410 L 390,320" stroke-dasharray="5 3" />
+                <circle cx="210" cy="320" r="5" stroke-opacity="0.5" />
+                <circle cx="390" cy="320" r="5" stroke-opacity="0.5" />
+
+                <path d="M 280,480 L 280,560 L 320,560 L 320,480 Z" stroke-opacity="0.4"/>
+                <line x1="280" y1="510" x2="320" y2="510" stroke-opacity="0.4"/>
+                <line x1="280" y1="535" x2="320" y2="535" stroke-opacity="0.4"/>
+
+                <path d="M 178,220 L 165,225 L 165,275 L 178,280" stroke-opacity="0.6"/>
+              </g>
+
+              <line class="laser-sweep" x1="0" y1="100" x2="600" y2="100" stroke="var(--color-accent)" stroke-width="1.5" stroke-opacity="0.7"/>
+
+              <g class="interactive-node" data-target="module-ocular">
+                <circle cx="345" cy="225" r="22" fill="url(#glow-grad)" class="glow-pulse" />
+                <circle cx="345" cy="225" r="6" fill="var(--color-accent)" class="node-dot" />
+                <path d="M 345,225 L 490,170" stroke="var(--color-accent)" stroke-width="1" stroke-dasharray="3 3" />
+                <rect x="490" y="150" width="100" height="30" fill="var(--color-card)" stroke="var(--color-accent)" stroke-width="1" class="node-panel-bg"/>
+                <text x="500" y="169" font-family="'Share Tech Mono', monospace" font-size="10" fill="var(--color-text-white)">OCULAR_OC-8</text>
+              </g>
+
+              <g class="interactive-node" data-target="module-spine">
+                <circle cx="300" cy="510" r="22" fill="url(#glow-grad)" class="glow-pulse" />
+                <circle cx="300" cy="510" r="6" fill="var(--color-accent)" class="node-dot" />
+                <path d="M 300,510 L 110,480" stroke="var(--color-accent)" stroke-width="1" stroke-dasharray="3 3" />
+                <rect x="10" y="465" width="100" height="30" fill="var(--color-card)" stroke="var(--color-accent)" stroke-width="1" class="node-panel-bg"/>
+                <text x="20" y="484" font-family="'Share Tech Mono', monospace" font-size="10" fill="var(--color-text-white)">SPINAL_UPLINK</text>
+              </g>
+
+              <g class="interactive-node" data-target="module-processor">
+                <circle cx="300" cy="150" r="22" fill="url(#glow-grad)" class="glow-pulse" />
+                <circle cx="300" cy="150" r="6" fill="var(--color-accent)" class="node-dot" />
+                <path d="M 300,150 L 440,90" stroke="var(--color-accent)" stroke-width="1" stroke-dasharray="3 3" />
+                <rect x="440" y="70" width="115" height="30" fill="var(--color-card)" stroke="var(--color-accent)" stroke-width="1" class="node-panel-bg"/>
+                <text x="450" y="89" font-family="'Share Tech Mono', monospace" font-size="10" fill="var(--color-text-white)">BIO-PROCESSOR</text>
+              </g>
+
+              <g class="interactive-node" data-target="module-audio">
+                <circle cx="165" cy="250" r="22" fill="url(#glow-grad)" class="glow-pulse" />
+                <circle cx="165" cy="250" r="6" fill="var(--color-accent)" class="node-dot" />
+                <path d="M 165,250 L 60,190" stroke="var(--color-accent)" stroke-width="1" stroke-dasharray="3 3" />
+                <rect x="10" y="175" width="100" height="30" fill="var(--color-card)" stroke="var(--color-accent)" stroke-width="1" class="node-panel-bg"/>
+                <text x="20" y="194" font-family="'Share Tech Mono', monospace" font-size="10" fill="var(--color-text-white)">AUDIO_DECK_A1</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="visualizer-footer">
+            <span>[WARNING] SYSTEM NODE ACCESS RESTRICTED</span>
+            <span>ERR_OK_0x98</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-compiler" id="compiler">
+    <div class="technical-divider">
+      <span class="div-line"></span>
+      <span class="div-label">02 // SYNAPSTIC INTEGRATION COMPILER</span>
+      <span class="div-line"></span>
+    </div>
+
+    <div class="compiler-layout">
+      <div class="compiler-card control-panel">
+        <div class="compiler-header">
+          <span class="compiler-title">NEURAL INTEGRATION COEFFICIENTS</span>
+          <span class="compiler-sub">ADJUST DYNAMIC HARDWARE LEVEL</span>
+        </div>
+
+        <div class="compiler-sliders">
+          <div class="slider-group">
+            <div class="slider-label-row">
+              <span class="slider-title">A. COGNITIVE BANDWIDTH BOOST</span>
+              <span class="slider-value" id="val-bandwidth">4.2 GHz</span>
+            </div>
+            <input type="range" id="slider-bandwidth" min="1.0" max="10.0" step="0.1" value="4.2" class="tactile-range">
+            <div class="slider-desc">Increases raw brain calculation rates. Excessive speeds trigger biological thermal stress.</div>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-label-row">
+              <span class="slider-title">B. SOMATIC REFLEX COEFFICIENT</span>
+              <span class="slider-value" id="val-reflex">0.24 ms</span>
+            </div>
+            <input type="range" id="slider-reflex" min="0.01" max="1.50" step="0.01" value="0.24" class="tactile-range">
+            <div class="slider-desc">Decreases mechanical neuron delay thresholds. Highly dependent on motor fluid pressures.</div>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-label-row">
+              <span class="slider-title">C. THERMAL HEAT SYNC DEPTH</span>
+              <span class="slider-value" id="val-thermal">350 W</span>
+            </div>
+            <input type="range" id="slider-thermal" min="100" max="1200" step="10" value="350" class="tactile-range">
+            <div class="slider-desc">Increases spinal cooling capability. Balances power drain and protects biological cells from cooking.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="compiler-card gauge-panel">
+        <div class="compiler-header">
+          <span class="compiler-title">CALCULATED SYNAPSE METRICS</span>
+          <span class="compiler-sub">REAL-TIME BIOMETRIC READOUTS</span>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-widget" id="widget-biocompatibility">
+            <span class="metric-label">BIOLOGICAL COMPATIBILITY</span>
+            <div class="metric-gauge-wrapper">
+              <svg class="radial-gauge" viewBox="0 0 100 100">
+                <circle class="gauge-bg" cx="50" cy="50" r="40" />
+                <circle class="gauge-fill" id="fill-biocompatibility" cx="50" cy="50" r="40" stroke-dasharray="251" stroke-dashoffset="62" />
+              </svg>
+              <div class="gauge-percentage" id="pct-biocompatibility">75%</div>
+            </div>
+            <span class="metric-status text-ok" id="status-biocompatibility">STABLE SYSTEM STATE</span>
+          </div>
+
+          <div class="progress-metrics">
+            <div class="progress-item">
+              <div class="progress-label-row">
+                <span>NEURAL LOAD RATIO</span>
+                <span id="txt-neural-load">38%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="bar-neural-load" style="width: 38%;"></div>
+              </div>
+            </div>
+
+            <div class="progress-item">
+              <div class="progress-label-row">
+                <span>POWER CONVERSION DRAIN</span>
+                <span id="txt-power-drain">480 W</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="bar-power-drain" style="width: 45%;"></div>
+              </div>
+            </div>
+
+            <div class="progress-item">
+              <div class="progress-label-row">
+                <span>BIOLOGICAL CELL HEAT</span>
+                <span id="txt-cell-heat">37.2 °C</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="bar-cell-heat" style="width: 37%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="critical-warning-box" id="warning-panel">
+          <div class="warning-header">
+            <span class="warning-icon">⚠</span>
+            <span class="warning-title">SYSTEM THRESHOLD BREACH DETECTED</span>
+          </div>
+          <p class="warning-text" id="warning-message">
+            Neural bandwidth exceeds current spinal cell thermal capacity. Reduce cognitive clock speeds or increase active liquid-nitrogen cooling metrics to prevent permanent cortex cell apoptosis.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-catalog" id="modules">
+    <div class="technical-divider">
+      <span class="div-line"></span>
+      <span class="div-label">03 // CERTIFIED UPGRADE HARDWARE MODULES</span>
+      <span class="div-line"></span>
+    </div>
+
+    <div class="catalog-grid">
+      <div class="module-card" id="module-ocular">
+        <div class="module-code">MODULE_ID // AEON-OC-8</div>
+        <div class="module-header-group">
+          <div class="module-icon-box">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+              <circle cx="12" cy="12" r="3" />
+              <path d="M12 5v2m0 10v2M5 12H3m18 0h-2" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="module-title">OC-8 Ocular Matrix</h3>
+            <span class="module-tag">SENSORY ENHANCEMENT</span>
+          </div>
+        </div>
+
+        <p class="module-desc">
+          Replace organic vitreous body with high-fidelity sensory lenses. Instantly overlay HUD readouts, thermal signatures, and light-wavelength spectrum vectors directly in the visual cortex.
+        </p>
+
+        <ul class="module-specs">
+          <li><strong>Resolution:</strong> 16K per pupil, dynamic frame alignment</li>
+          <li><strong>Modes:</strong> Thermal, UV, Electromagnetic spectrum, LiDAR</li>
+          <li><strong>Cortex Load:</strong> 120 Giga-synapses/sec</li>
+        </ul>
+
+        <div class="module-purchase-row">
+          <div class="price-box">
+            <span class="price-val">0.18 BTC</span>
+            <span class="price-fiat">$11,800 USD</span>
+          </div>
+          <button class="btn btn-buy" data-module="AEON-OC-8">INSTALL CORE</button>
+        </div>
+      </div>
+
+      <div class="module-card" id="module-spine">
+        <div class="module-code">MODULE_ID // AEON-SP-G5</div>
+        <div class="module-header-group">
+          <div class="module-icon-box">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+              <rect x="9" y="1" width="6" height="4" rx="1" />
+              <rect x="9" y="7" width="6" height="4" rx="1" />
+              <rect x="9" y="13" width="6" height="4" rx="1" />
+              <rect x="9" y="19" width="6" height="4" rx="1" />
+              <line x1="12" y1="5" x2="12" y2="7" />
+              <line x1="12" y1="11" x2="12" y2="13" />
+              <line x1="12" y1="17" x2="12" y2="19" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="module-title">C-6 Spinal Uplink</h3>
+            <span class="module-tag">SOMATIC MOTOR LINK</span>
+          </div>
+        </div>
+
+        <p class="module-desc">
+          Reinforce central neural pathways with a liquid-chilled titanium support frame. Integrates direct motor-loop bypasses, bypassing sensory delay to give lightning reflex execution times.
+        </p>
+
+        <ul class="module-specs">
+          <li><strong>Reflex Latency:</strong> Sub 0.05 ms motor loop bypass</li>
+          <li><strong>Spinal Support:</strong> 2,400 kg compression rating</li>
+          <li><strong>Cooling Capacity:</strong> 800W integrated heat pipe</li>
+        </ul>
+
+        <div class="module-purchase-row">
+          <div class="price-box">
+            <span class="price-val">0.32 BTC</span>
+            <span class="price-fiat">$21,000 USD</span>
+          </div>
+          <button class="btn btn-buy" data-module="AEON-SP-G5">INSTALL CORE</button>
+        </div>
+      </div>
+
+      <div class="module-card" id="module-processor">
+        <div class="module-code">MODULE_ID // AEON-N1-BIO</div>
+        <div class="module-header-group">
+          <div class="module-icon-box">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+              <rect x="4" y="4" width="16" height="16" rx="2" />
+              <line x1="9" y1="9" x2="15" y2="9" />
+              <line x1="9" y1="13" x2="15" y2="13" />
+              <line x1="9" y1="17" x2="15" y2="17" />
+              <line x1="12" y1="1" x2="12" y2="4" />
+              <line x1="12" y1="20" x2="12" y2="23" />
+              <line x1="1" y1="12" x2="4" y2="12" />
+              <line x1="20" y1="12" x2="23" y2="12" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="module-title">N-1 Bio-Processor</h3>
+            <span class="module-tag">CENTRAL NERVOUS SYSTEM</span>
+          </div>
+        </div>
+
+        <p class="module-desc">
+          Replace biological hippocampus structures with hyper-dense synthetic crystalline memory nodes. Run visual subroutines, compound calculations, and optimize cognitive storage capacity.
+        </p>
+
+        <ul class="module-specs">
+          <li><strong>Bandwidth Clock:</strong> Scalable up to 10.0 GHz</li>
+          <li><strong>Synthetic Nodes:</strong> 12 Trillion synaptic clusters</li>
+          <li><strong>Safety Guard:</strong> Auto-shutoff on high cortex temperature</li>
+        </ul>
+
+        <div class="module-purchase-row">
+          <div class="price-box">
+            <span class="price-val">0.45 BTC</span>
+            <span class="price-fiat">$29,500 USD</span>
+          </div>
+          <button class="btn btn-buy" data-module="AEON-N1-BIO">INSTALL CORE</button>
+        </div>
+      </div>
+
+      <div class="module-card" id="module-audio">
+        <div class="module-code">MODULE_ID // AEON-AUD-A1</div>
+        <div class="module-header-group">
+          <div class="module-icon-box">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none">
+              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v4M8 23h8" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="module-title">A-1 Auditory Deck</h3>
+            <span class="module-tag">SOUND & SIGNAL DAMPING</span>
+          </div>
+        </div>
+
+        <p class="module-desc">
+          Replace standard middle ear mechanics with precision synthetic membranes. Isolate sub-audible frequencies, decrypt secure radio waveforms, and suppress traumatic audio blast pressures dynamically.
+        </p>
+
+        <ul class="module-specs">
+          <li><strong>Range:</strong> 0.5 Hz to 120,000 Hz auditory range</li>
+          <li><strong>Damping:</strong> Real-time anti-phase wave noise cancellation</li>
+          <li><strong>Decoding:</strong> High-bandwidth digital radio receiver</li>
+        </ul>
+
+        <div class="module-purchase-row">
+          <div class="price-box">
+            <span class="price-val">0.12 BTC</span>
+            <span class="price-fiat">$7,900 USD</span>
+          </div>
+          <button class="btn btn-buy" data-module="AEON-AUD-A1">INSTALL CORE</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-terminal" id="terminal">
+    <div class="technical-divider">
+      <span class="div-line"></span>
+      <span class="div-label">04 // INTEGRATED CORE TELEMETRY PORTAL</span>
+      <span class="div-line"></span>
+    </div>
+
+    <div class="terminal-container">
+      <div class="terminal-header">
+        <div class="status-indicator-group">
+          <span class="status-dot green"></span>
+          <span class="status-dot yellow"></span>
+          <span class="status-dot red"></span>
+        </div>
+        <span class="terminal-title">AEON SHELL TERMINAL // v5.08-STABLE</span>
+        <span class="terminal-env">TERM: SSH_LINK</span>
+      </div>
+
+      <div class="terminal-output" id="terminal-screen">
+        <div class="output-line">// AEON NEURAL SYSTEMS INTEGRATION SHELL</div>
+        <div class="output-line">// INITIALIZING COMPATIBILITY MATRIX HANDSHAKE...</div>
+        <div class="output-line">// ENCRYPTION LEVEL: QUANTUM CO-PROCESSOR ENABLED</div>
+        <div class="output-line text-ok">// ALL CORE BIOSENSORS RESPONDING. SYSTEM ONLINE.</div>
+        <div class="output-line">// Type 'help' to review available interface routines.</div>
+        <div class="output-line"></div>
+      </div>
+
+      <div class="terminal-input-row">
+        <span class="terminal-prompt">AEON_USER@NEURAL_UPLINK:~$</span>
+        <input type="text" id="terminal-input" placeholder="Enter system routine command..." autofocus>
+      </div>
+
+      <div class="terminal-shortcuts">
+        <span class="macro-label">ROUTINE SHORTCUTS:</span>
+        <button class="macro-btn" data-command="help">help</button>
+        <button class="macro-btn" data-command="diagnose">diagnose</button>
+        <button class="macro-btn" data-command="modules">modules</button>
+        <button class="macro-btn" data-command="status">status</button>
+        <button class="macro-btn" data-command="clear">clear</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="system-footer">
+    <div class="footer-layout">
+      <div class="footer-block main-block">
+        <span class="logo-text">AEON // NEURAL_LINK</span>
+        <p class="footer-bio">
+          Synthesizing structural biology and advanced robotics since 2088. We construct custom mechanical organs, neural transceivers, and visual array matrices for selective cognitive isolation.
+        </p>
+        <div class="server-coordinates">
+          HQ_COORDS: 35.6895° N, 139.6917° E // UNIT: C-BETA-9
+        </div>
+      </div>
+
+      <div class="footer-block link-block">
+        <span class="block-title">SYSTEM SECIONS</span>
+        <a href="#blueprint" class="footer-link">Augmentation blueprints</a>
+        <a href="#compiler" class="footer-link">Synapse compiler</a>
+        <a href="#modules" class="footer-link">Module catalog</a>
+        <a href="#terminal" class="footer-link">Shell interface</a>
+      </div>
+
+      <div class="footer-block stats-block">
+        <span class="block-title">TELEMETRY DATA</span>
+        <div class="telemetry-item">
+          <span class="telemetry-lbl">KERNEL_VERSION:</span>
+          <span class="telemetry-val">5.8.1-aeon-rt</span>
+        </div>
+        <div class="telemetry-item">
+          <span class="telemetry-lbl">CORE_CPU_LOAD:</span>
+          <span class="telemetry-val" id="cpu-load-val">18.4%</span>
+        </div>
+        <div class="telemetry-item">
+          <span class="telemetry-lbl">MEM_BANDWIDTH:</span>
+          <span class="telemetry-val">998.4 GB/s</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="disclaimer">
+        CLASSIFIED SPECIFICATION. REPRODUCTION OR UNSANCTIONED COGNITIVE UPLINK IS PUNISHABLE BY PHYSICAL CORE FLUSH.
+      </div>
+      <div class="copyright">
+        © 2026-2088 AEON NEURAL INDUSTRIES. ALL RIGHTS SECURED UNDER TRANS-HUMAN COALITION TREATY.
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
